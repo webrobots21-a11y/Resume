@@ -1,0 +1,814 @@
+html{
+  position: relative;
+  height: 100%;
+	box-sizing: border-box;
+	
+  }
+  
+  *,
+  *::after,
+  *::before{
+	box-sizing: inherit;
+  }
+  
+  ul[class],
+  ol[class] {
+	padding: 0;
+  }
+  
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  ul[class],
+  ol[class],
+  li,
+  figure,
+  figcaption,
+  blockquote,
+  dl,
+  dd {
+	margin: 0;
+  }
+  
+  ul[class] {
+	list-style: none;
+  }
+  
+  img {
+	max-width: 100%;
+	display: block;
+  }
+  
+  input,
+  button,
+  textarea,
+  select {
+	font: inherit;
+  }
+a {
+	text-decoration: none;
+}
+nav {
+  list-style: none;
+}
+
+body {
+  min-height: 100vh;
+	font-family: 'Roboto italic', sans-serif;
+	font-weight: 400;
+	font-size: 17px;
+	line-height: 27px;
+	color: #0E0E0E;
+}
+
+.container {
+max-width: 1440px;
+padding: 0 10px;
+margin: 0 auto;
+background: rgb(255, 255, 255);
+overflow: hidden;
+}
+
+.wrapper {
+width: 1420px;
+height: auto;
+
+}
+
+.header {
+width: 1440px;
+height: 64px;
+}
+.header__text {
+  width: 170px;
+  height: 25px;
+  font-size: 24px;
+  margin-top: 30px;
+  margin-left: 50px;
+  
+}
+
+.top__inner {
+position: relative;
+height: 410px;
+background-image: url(../images/app/bg.webp);
+background-repeat: no-repeat;
+background-size: 110%;
+}
+.top__foto{
+  position: relative;
+  width: 200px;
+  left: 1120px;
+ 
+}
+.top__foto img{
+  position: absolute;
+  width: 150px;
+  top: 25px;
+  
+}
+.about__title {
+position: absolute;
+width: 205px;
+top: 98px;
+left: 610px;
+color: rgb(255, 255, 255);
+font-family: 'Enter';
+font-size: 47px;
+font-weight: 400;
+line-height: 44px;
+letter-spacing: 0%;
+text-align: left;
+}
+.about__subtitle{
+  position: absolute;
+  width: 470px;
+  height: 100px;
+  padding-top: 10px;
+  top: 143px;
+  left: 610px;
+color: rgb(255, 255, 255);
+font-family: Roboto;
+font-size: 47px;
+font-weight: 400;
+line-height: 44px;
+letter-spacing: 0%;
+text-align: left;
+}
+.nav {
+  position: absolute;
+  width: 240px;
+  height: 100px;
+  left: 620px;
+  bottom: 30px;
+}
+.btn{
+  position: absolute;
+  left: 5px;
+  top: 25px;
+  width: 230px;
+  height: 40px;
+  cursor: pointer;
+  border: none;
+  background-color: rgb(219, 239, 219);
+  border-radius: 10px;
+  font-size: 16px; 
+}
+.btn:hover{
+  background-color: rgb(241, 239, 237);
+  box-shadow: 2px 8px 20px 2px rgb(249, 249, 248);
+}
+
+
+.skills__inner {
+  width: 1440px;
+  height: 488px;
+  background: rgb(237, 237, 237);
+}
+.skills__info {
+  font-family: inherit;
+width: 1200px;
+margin-left: 40px;
+padding-top: 80px;
+display: flex;
+justify-content: space-between;
+}
+.skills__box {
+  width: 160px;
+  height: 56px;
+
+}
+.skills__title{
+  width: 160px;
+  margin-left: 240px;
+}
+.skills__nav{ 
+  width: 200px;
+  margin-left: 235px;
+  margin-top: 20px;
+}
+.skills__list {
+  width: 540px;
+  height: 348px;
+}
+.skills__text {
+  width: 460px;
+  height: 45px;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.study{
+  width: 380px;
+  height: 140px;
+  font-size: 21px;
+  font-weight: 400;
+  margin-top: 80px;
+
+ 
+}
+.hamburger-menu-button {
+    display: block; /* Или 'inline-block' в зависимости от макета */
+    cursor: pointer;
+    padding: 10px;
+    background-color: #f0f0f0; /* Цвет фона кнопки */
+    border: none;
+    outline: none;
+    position: relative;
+    z-index: 10; /* Убедитесь, что кнопка поверх остального */
+}
+
+.hamburger-menu-button span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #333; /* Цвет линий */
+    margin: 5px 0;
+    transition: 0.4s;
+}
+
+.menu {
+    display: none; /* Начните с скрытого меню */
+    position: fixed; /* Или 'absolute', если меню нужно разместить внутри другого блока */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Полупрозрачный фон */
+    z-index: 5; /* Ниже, чем кнопка */
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.menu li {
+    margin: 20px 0;
+}
+
+.menu a {
+    display: block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 40px;
+}
+
+.menu.active {
+    display: block; /* Показать меню при добавлении класса 'active' */
+}
+
+/* Стили для анимации */
+.hamburger-menu-button.active span:nth-child(1) {
+    transform: rotate(-45deg) translate(-5px, 6px);
+}
+
+.hamburger-menu-button.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger-menu-button.active span:nth-child(3) {
+    transform: rotate(45deg) translate(-5px, -6px);
+}
+
+ .slider{
+      height: 260px;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+ }
+
+ .swiper {
+      width: 100%;
+      height: 100%;
+      top: 20px;
+      right: 20px;
+    }
+
+    .swiper-slide {
+      
+      
+      background: #fcfcfc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+
+.footer {
+  color: rgb(255, 255, 255);
+  
+}
+.footer__inner {
+  background-color: #0E0E0E;
+  padding-bottom: 40px;
+}
+.footer__content {
+  max-width: 1170px;
+  height: 210px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer__info {
+width: 460px;
+}
+.footer__info-text {
+  width: 178px;
+  color: rgb(255, 255, 255);
+font-family: 'Inter', sans-serif;
+font-size: 17px;
+font-weight: 500;
+line-height: 30px;
+letter-spacing: 0%;
+text-align: left;
+}
+.footer__items {
+  width: 100px;
+  height: 22px;
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  gap: 0 10px;
+}
+
+.footer__info-title {
+  width: 185px;
+  height: 45px;
+  color: rgb(255, 255, 255);
+margin-top: 30px;
+margin-left: 130px;
+font-size: 28px;
+font-weight: 400;
+line-height: 44px;
+letter-spacing: 0%;
+text-align: left;
+}
+.footer__info-text {
+  width: 340px;
+  height: 80px;
+  color: rgb(255, 255, 255);
+font-size: 16px;
+font-weight: 400;
+line-height: 26px;
+letter-spacing: 0%;
+text-align: left;
+padding-left: 130px;
+padding-bottom: 180px;
+}
+.phone {
+  color: rgb(255, 255, 255);
+  padding-left: 130px;
+ 
+}
+.email {
+  color: rgb(255, 255, 255);
+  width: 220px;
+  margin-left: 130px;
+  margin-top: 20px;
+ 
+}
+.footer__contacts {
+  width: 300px;
+  height: 60px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.footer__box {
+  width: 50px;
+  height: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+.footer__social {
+  width: 150px;
+  height: 35px;
+  margin-left: 130px;
+  margin-top: 30px;
+}
+
+.footer__subtitle {
+  width: 170px;
+  height: 20px;
+ 
+  margin-top: 40px;
+  margin-left: 160px;
+  color: rgb(150, 150, 150);
+font-size: 15px;
+font-weight: 500;
+line-height: 18px;
+letter-spacing: 0%;
+text-align: left;
+}
+.form {
+  position: relative;
+  width: 570px;
+  margin-top: 40px;
+  margin-bottom: 30px;
+  color: #fff;
+}
+.email {
+background: #0E0E0E;
+color: rgb(255, 255, 255);
+padding-bottom: 10px;
+font-size: 17px;
+font-weight: 400;
+line-height: 19px;
+letter-spacing: 0%;
+text-align: left;
+}
+.form input {
+  width: 500px;
+ height: auto;
+  background: none;
+  border: none;
+  color: rgb(255, 255, 255);
+    border-bottom: 2px solid rgb(255, 255, 255);
+    display: block;
+    width: 100%;
+    line-height: 20px;
+    letter-spacing: 3.71px;
+    font-size: 16px;
+    margin-right: 100px;
+}
+
+.form button {
+  width: 76px;
+  height: 30px;
+ margin: 30px auto;
+  background: none;
+  color: rgb(255, 255, 255);
+  text-align: end;
+  cursor: pointer;
+}
+.form button:hover{
+  box-shadow: 2px 8px 20px 2px rgb(211, 205, 205);
+}
+
+.footer__list {
+ width: 826px;
+ 
+}
+.footer__menu {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  
+}
+.footer__menu-item {
+width: 170px;
+}
+
+.footer__menu-link {
+width: 180px;
+margin-left: 50px;
+color: rgb(255, 255, 255);
+font-size: 17px;
+font-weight: 500;
+line-height: 40px;
+letter-spacing: 0 ;
+}
+.footer__menu-item:nth-child(3){
+width: 90px;
+padding-bottom: 43px;
+}
+.footer__run {
+position: absolute;
+right: 180px;
+color: #fff;
+}
+
+@media (max-width: 1200px){
+  .wrapper {
+    width: 1200px;
+  }
+  .top__foto{
+    
+    left: 52px;
+  }
+  .skills__info{
+    width: 1000px;
+  }
+  .footer__inner{
+    width: 1200px;
+  }
+}
+@media (max-width: 1050px){
+  .about__title{
+    left: 410px;
+  }
+  .about__subtitle{
+    left: 410px;
+  }
+  .top__foto{
+    left: 30px;
+  }
+  .nav{
+    left: 420px;
+  }
+  .skills__inner{
+    width: 1000px;
+  }
+  .skills__info{
+    width: 900px;
+  }
+  .skills__title{
+    margin-left: 30px;
+  }
+  .skills__nav{
+    margin-left: 30px;
+  }
+  .study{
+    width: 300px;
+    font-size: 18px;
+  }
+  .menu.active{
+    width: 1050px;
+  }
+  .menu ul{
+    top: 30%;
+  }
+  .footer__inner{
+    width: 1050px;
+  }
+}
+@media (max-width: 890px){
+  .about__title{
+    left: 250px;
+    font-size: 36px;
+  }
+  .about__subtitle{
+    left: 250px;
+    font-size: 36px;
+    width: 350px;
+  }
+ 
+  .menu.active{
+    width: 870px;
+  }
+  .footer__inner,
+  .footer__content{
+    width: 890px;
+    height: auto;
+    
+  }
+  .footer__info{
+    width: 300px;
+  }
+  .footer__info-title{
+    margin-left: 30px;
+  }
+  .phone{
+    padding-left: 30px;
+  }
+  .email{margin-left: 30px;}
+
+  .footer__social{
+    margin-left: 30px;
+  }
+
+  .footer form{
+    width: 400px;
+    margin-right: 60px;
+  }
+}
+@media (max-width: 770px){
+  .nav{
+    left: 240px;
+  }
+ .menu.active{
+  width: 770px;
+ }
+ .menu ul{
+  top: 40%;
+ }
+  .skills__info{
+    width: 720px;
+    margin-left: 0px;
+  }
+  .skills__text{
+    width: 390px;
+    margin-left: 30px;
+  }
+  .skills__list{
+    width: 450px;
+  }
+  .study{
+    width: 200px;
+    font-size: 16px;
+    margin-left: 0px;
+  }
+  .study p{
+    width: 200px;
+  }
+  .footer__inner,
+  .footer__content{
+    width: 750px;}
+}
+@media (max-width:680px){
+  .skills__inner,
+  .skills__info{
+    width: 660px;
+    height: 620px;
+  }
+  .study{
+    width: 420px;
+  margin-top: 300px;
+  margin-left: 10px;
+  }
+  .study p{
+    width: 400px;
+  }
+  .skills__list{
+    margin-right: 60px;
+  }
+  .skills__text{
+    margin-left: 60px;
+  }
+  .footer__inner,
+  .footer__content{
+    width: 660px;
+    height: 240px;
+  padding-bottom: 0;}
+
+  .footer__info{
+      width: 220px;
+      margin-right: 20px;
+    }
+}
+@media (max-width:620px){
+
+  .about__subtitle{
+    width: 300px;
+    font-size: 30px;
+  }
+}
+.top__foto{
+  display: none;
+}
+.nav{
+  height: 65px;
+  margin-bottom: 40px;
+}
+.btn{
+  margin-bottom: 10px;
+}
+@media (max-width:580px){
+  .about__subtitle{
+    width: 220px;
+    height: 120px;
+    font-size: 28px;
+    line-height: 32px;
+  }
+ .about{
+  position: relative;
+ }
+ .nav{
+  position: absolute;
+  left: 230px;
+  top: 20px;
+ }
+ .skills__info{
+  width: 560px;
+ }
+ .skills__title{
+  width: 110px;
+ }
+ .skills__text{
+  width: 260px;
+  margin-left: 30px;
+ }
+ .skills__nav{
+  width: 100px;
+  height: 460px;
+ }
+ .skills__list{
+  width: 400px
+ }
+
+.footer__inner,
+.footer__content{
+  width: 560px;
+}
+.footer__contacts{
+  width: 210px;
+}
+.footer form{
+  width: 340px;
+}
+form {
+  width: 340px;
+}
+.footer__subtitle{
+  margin-left: 0px;
+}
+.form input{
+  width: 340px;
+}
+.menu a {
+    font-size: 30px;
+}
+}
+@media (max-width: 495px){
+  .about__title{
+    width: 165px;
+    
+    font-size: 32px;
+  }
+  .about__subtitle{
+    width: 190px;
+    height: 130px;
+    padding-top: 0px;
+  }
+  .nav{
+   width: 210px;
+  }
+  .btn{
+    width: 200px;
+  }
+  .skills__inner,
+  .skills__info{
+    width: 490px;
+  }
+  .swiper{
+    width: 300px;
+  }
+  .swiper-slide{
+    width: 300px;
+  }
+  .footer__content{
+    width: 490px;
+  }
+}
+@media (max-width: 440px){
+  .top__inner{
+    position: relative;
+    height: 280px;
+  }
+  .about__title{
+    position: absolute;
+    width: 165px;
+    top: 10px;
+    left: 40px;
+    font-size: 30px;
+  }
+  .about__subtitle{
+    position: absolute;
+    width: 260px;
+    height: 120px;
+    top: 100px;
+    left: 40px;
+    
+  }
+  .nav{
+    left: 140px;
+  }
+  .btn{
+    position: absolute;
+    width: 200px;
+    height: 40px;
+    left: 0px;
+    top: 38px;
+  }
+  .menu.active{
+  width: 440px;
+ }
+ .menu ul{
+  top: 40%;
+ }
+
+ .skills__inner,
+  .skills__info{
+    width: 440px;
+  }
+  .swiper{
+    width: 260px;
+  }
+  .swiper-slide{
+    width: 260px;
+  }
+ .study p{
+  width: 360px;
+ }
+}
+
+
